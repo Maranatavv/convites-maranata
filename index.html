@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7fa">
+<title>Convite para o Culto | Igreja Cristã Maranata</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><b>✦</b> Convite <strong>Maranata</strong></a><span>GERADOR DE CONVITES</span></header>
+<main class="page">
+<section class="intro"><p class="eyebrow">COMPARTILHE UM CONVITE</p><h1>Convide alguém para o culto</h1><p>Preencha os dados abaixo e prepare um convite especial para compartilhar.</p></section>
+<div class="workspace">
+<section class="form-panel">
+<h2>Personalize seu convite</h2><p class="help">É rápido e não precisa criar uma conta.</p>
+<div class="switch"><button class="type selected" data-type="pessoal" type="button">👨‍👩‍👧 Convite pessoal</button><button class="type" data-type="autoridade" type="button">🏛️ Autoridade</button></div>
+<form id="form">
+<label id="guestLabel" for="guest">Nome do convidado</label><input id="guest" maxlength="70" value="Família Souza" placeholder="Ex.: Família Souza"><small id="hint">Pode ser o nome de uma pessoa ou de uma família.</small>
+<label for="church">Igreja <span>(opcional)</span></label><input id="church" maxlength="70" value="Igreja Cristã Maranata" placeholder="Ex.: Igreja Cristã Maranata - Praia do Canto">
+<label for="address">Endereço da igreja</label><textarea id="address" maxlength="140" rows="2" placeholder="Rua, número, bairro e cidade">Informe o endereço da igreja</textarea>
+<label for="time">Horário do culto na sua região</label><select id="time"><option>07h00</option><option>09h00</option><option>10h00</option><option>18h00</option><option selected>19h00</option><option>19h30</option><option>20h00</option><option>Outro horário</option></select>
+<div id="customWrap" class="hidden"><label for="customTime">Informe o horário</label><input id="customTime" type="time" value="19:00"></div>
+<button class="download" id="download" type="button">↓ Baixar convite</button>
+<p class="privacy">🔒 O convite é montado no seu dispositivo. Os dados não são enviados para um servidor.</p>
+</form>
+</section>
+<section class="preview-panel"><div class="preview-head"><div><p class="eyebrow">PRÉ-VISUALIZAÇÃO</p><h2>Seu convite</h2></div><span class="live">● ATUALIZANDO</span></div>
+<div class="canvas-wrap"><canvas id="card" width="900" height="1200" aria-label="Prévia do convite personalizado"></canvas></div>
+<p class="preview-help">A imagem é atualizada automaticamente conforme você preenche os campos.</p></section>
+</div></main>
+<footer>Convite Maranata · Ferramenta independente para criação de convites</footer>
+<script src="script.js"></script>
+</body></html>
